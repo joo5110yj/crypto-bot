@@ -1,0 +1,22 @@
+{
+  "tasks": {
+    "task-1781109947332-aqav93": {
+      "taskId": "task-1781109947332-aqav93",
+      "type": "bugfix",
+      "description": "Harden live listing-short executor: P2 actual-notional loss-cap accounting; P4 API-error must not fake stop-fired; P1 cover (not abandon) open positions on cap-trip; P3 pre-flight get_positions to prevent double-entry on restart; P6 singleton PID lock in runner; P5 correct LIVE/TESTNET log label; P1b loud alert + verification on stop-placement failure. Add unit tests for each. Then restart the (currently 0-position) live bot.",
+      "priority": "critical",
+      "status": "pending",
+      "progress": 0,
+      "assignedTo": [],
+      "tags": [
+        "listing-short",
+        "real-money",
+        "safety"
+      ],
+      "createdAt": "2026-06-10T16:45:47.332Z",
+      "startedAt": null,
+      "completedAt": null
+    }
+  },
+  "version": "3.0.0"
+}

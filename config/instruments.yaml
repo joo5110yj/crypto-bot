@@ -1,0 +1,22 @@
+# Symbol universe. Tier 1 = full risk. Tier 2 = half risk.
+# Correlation guard applies across tier-1 majors (BTC/ETH/SOL/BNB).
+
+majors_for_correlation: [BTCUSDT, ETHUSDT, SOLUSDT, BNBUSDT]
+
+instruments:
+  - symbol: BTCUSDT
+    tier: 1
+  - symbol: ETHUSDT
+    tier: 1
+  - symbol: SOLUSDT
+    tier: 1
+  - symbol: BNBUSDT
+    tier: 1
+  - symbol: XRPUSDT
+    tier: 1
+  - symbol: DOGEUSDT
+    tier: 2
+  - symbol: AVAXUSDT
+    tier: 2
+  - symbol: LINKUSDT
+    tier: 2

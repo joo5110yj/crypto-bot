@@ -1,0 +1,23 @@
+# Core
+requests==2.32.3
+websocket-client==1.8.0
+pyyaml==6.0.2
+python-dotenv==1.0.1
+
+# Data / analysis
+# Verified stack: all 10 spec indicators work on pandas 2.3.3 / numpy 2.2.6.
+# pandas-ta 0.4.71b0 requires pandas>=2.3.2; we cap <3.0 to avoid pandas-3 breakage.
+# NOTE: pandas-ta 0.4.x changed signatures — call indicators with KEYWORD args
+#   (e.g. ta.supertrend(h, l, c, length=10, multiplier=3.0)); positional multiplier breaks.
+pandas==2.3.3
+numpy==2.2.6
+pandas-ta==0.4.71b0
+pyarrow==18.1.0          # parquet cache
+
+# Display / logging
+rich==13.9.4
+
+# Testing
+pytest==8.3.4
+pytest-mock==3.14.0
+requests-mock==1.12.1

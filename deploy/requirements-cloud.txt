@@ -1,0 +1,5 @@
+# Minimal runtime deps for the two listing pollers (no pandas/numpy needed).
+requests==2.32.3
+pyyaml==6.0.2
+python-dotenv==1.0.1
+rich==13.9.4

@@ -1,0 +1,29 @@
+# Secrets
+.env
+*.key
+
+# Kill switch flag
+.kill_switch_active
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Data cache & state
+data_cache/
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+logs/
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

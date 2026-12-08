@@ -1,0 +1,24 @@
+{
+  "swarms": {
+    "swarm-1781108505592-juf857": {
+      "swarmId": "swarm-1781108505592-juf857",
+      "topology": "hierarchical-mesh",
+      "maxAgents": 6,
+      "status": "running",
+      "agents": [],
+      "tasks": [],
+      "config": {
+        "topology": "hierarchical-mesh",
+        "maxAgents": 6,
+        "strategy": "specialized",
+        "communicationProtocol": "message-bus",
+        "autoScaling": true,
+        "consensusMechanism": "majority"
+      },
+      "createdAt": "2026-06-10T16:21:45.592Z",
+      "updatedAt": "2026-06-10T16:21:45.592Z",
+      "pid": 10216
+    }
+  },
+  "version": "3.0.0"
+}
